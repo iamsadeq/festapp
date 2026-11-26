@@ -1,0 +1,8 @@
+{
+  "name": "Festapp",
+  "description": "The ultimate companion for festival-goers. Discover music, art, and culture events, find buddies, and join community gatherings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
