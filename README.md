@@ -3,7 +3,7 @@
 A mobile-first festival companion: browse festivals across Türkiye, see details and dates, plan with a calendar,
 find people going to the same events, and get ideas for small fan gatherings.
 
-**Live:** https://festapp.iamsadeq.dev · **Portfolio:** https://iamsadeq.dev
+**Live:** https://festapp-pi.vercel.app · **Portfolio:** https://iamsadeq.dev
 
 > Prototype with sample data. The original version suggested gathering ideas with Gemini; this public build uses a
 > built-in list so it runs without any API key.
